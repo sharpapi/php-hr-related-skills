@@ -87,19 +87,47 @@ try {
 
 ## Example Response
 ```json
+
 {
-  "data": {
-    "type": "api_job_result",
-    "id": "job-id-here",
-    "attributes": {
-      "status": "success",
-      "type": "content_processing",
-      "result": {
-        "content": "Processed result content here..."
-      }
+    "data": {
+        "type": "api_job_result",
+        "id": "bac70cd7-5347-4443-9632-c82019f73e9a",
+        "attributes": {
+            "status": "success",
+            "type": "hr_related_skills",
+            "result": {
+                "skill": "Quicken",
+                "related_skills": [
+                    {
+                        "name": "Accounting",
+                        "weight": 8.7
+                    },
+                    {
+                        "name": "Bookkeeping",
+                        "weight": 7
+                    },
+                    {
+                        "name": "Financial Management",
+                        "weight": 6.8
+                    },
+                    {
+                        "name": "Financial Reporting",
+                        "weight": 7.5
+                    },
+                    {
+                        "name": "Microsoft Excel",
+                        "weight": 6.5
+                    },
+                    {
+                        "name": "QuickBooks",
+                        "weight": 9.2
+                    }
+                ]
+            }
+        }
     }
-  }
 }
+
 ```
 ---
 
