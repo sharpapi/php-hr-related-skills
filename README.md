@@ -131,6 +131,20 @@ try {
 ```
 ---
 
+## Links
+
+Learn more about the [Related Skills Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/related-skills-generator) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Skills Database API](https://sharpapi.com/en/catalog/utility/skills-database-api)
+- [Related Job Positions Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/related-job-positions-generator)
+- [Resume/CV Parsing API](https://sharpapi.com/en/catalog/ai/hr-tech/resume-cv-parsing)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
